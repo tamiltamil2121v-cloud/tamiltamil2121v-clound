@@ -1,6 +1,6 @@
 # 💫 About Me:
 <br><br>Aspiring Data Analyst with a solid foundation in **Excel**, **Python**, **Power BI**, and **SQL**. Currently leveling up my skills in **visual storytelling** and **dashboard design** through the ImageCon course.<br><br>I love transforming raw data into meaningful insights and crafting visuals that drive clear decision-making. Whether it's analyzing sales trends or fitness center KPIs, I focus on **clarity**, **impact**, and **storytelling**.<br><br>---<br><br>## 💡 Core Strengths<br>- 🧮 Advanced Excel techniques for dynamic dashboards  <br>- 🐍 Python (pandas, matplotlib) for data cleaning & visualization  <br>- 📊 Power BI for interactive reporting & KPI tracking  <br>- 🗃️ SQL for querying, filtering & aggregating relational data  <br><br>---<br><br>## 🎯 What Drives Me<br>I'm passionate about making data **accessible**, **engaging**, and **actionable**. I believe good analysis should speak clearly — not just to analysts, but to decision-makers and learners alike.<br><br>I’m actively building projects to showcase my skills and connect with professionals who value **data-driven thinking** and **clean design**.<br><br>---<br><br><br>
-
+ 
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tamiltamil2121V@gmail.com) 
